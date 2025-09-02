@@ -1,0 +1,59 @@
+.leaveDetails{
+    &_container{
+        margin: 20px 0;
+        &_list{
+            display: flex;
+            width: 100%;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(23, 32, 38, 0.10);
+            &_date{
+                width: 20%;
+                color: #000C3E;
+                font-weight: 600;
+                font-size: 12px;
+                :first-child{
+                    margin-bottom: 5px;
+                }
+                :last-child{
+                    font-size: 30px;
+                    margin: 0;
+                }
+            }
+            &_info{
+                width: 80%;
+                color: #444;
+                font-weight: 500;
+                font-size: 16px;
+                :last-child{
+                    color: #939393;
+                    font-size: 14px;
+                    font-weight: 300;
+                    margin: 0;
+                }
+                &_btn-group{
+                    display: inline-flex;
+                    gap: 5px;
+                    float: right;
+                    &_submit{
+                        width: 36px;
+                        height: 36px;
+                        background: none;
+                        border: none;
+                        background-color: #CCF5FB;
+                        border-radius: 30px;
+                    }
+                    &_cancel{
+                        width: 36px;
+                        height: 36px;
+                        background: none;
+                        border: none;
+                        background: #DDDDDD;
+                        border-radius: 20px;
+                        & span{ color: #444444; }
+                        text-align: center;
+                    }
+                }                
+            }
+        }
+    }
+}

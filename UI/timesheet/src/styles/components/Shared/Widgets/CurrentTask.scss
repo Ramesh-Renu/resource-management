@@ -1,0 +1,118 @@
+.currentTask{
+    background-color: #ffffff;
+    margin: 30px;
+    padding: 40px 40px 20px 40px;
+    width: auto !important;
+    &_body{            
+        margin-top: 20px;
+        &_list{
+            display: flex;
+            gap: 30px;
+            max-height: 120px;
+            &:not(:last-child){
+                border-bottom: 1px solid rgba(23, 32, 38, 0.10);
+            }                
+            &_info{
+                display: inline-flex;
+                align-items: center;
+                gap: 20px;
+                width: 35%;
+                a{
+                    color: #6171E2;
+                    padding: 20px;
+                    background-color: #E8EBFD;
+                    border-radius: 30px;
+                    text-decoration: none;
+                    font-weight: 700;
+                    font-size: 14px;
+                }
+                &_title{
+                    font-style: normal;
+                    &_info{
+                        font-size: 18px;
+                        font-weight: 500;
+                        color: #444;
+                        margin: 0;
+                    }
+                    &_desc{
+                        color: #646464;
+                        text-overflow: ellipsis;
+                        font-size: 14px;
+                        font-weight: 300;
+                        margin: 0;
+                        margin-top: 10px;
+                    }
+                }
+            }
+            &_container{
+                display: inline-flex;
+                align-items: center;
+                gap: 30px;                    
+                &_working{
+                    &_info{
+                        font-size: 20px;
+                        color: #444;
+                        font-weight: 700;
+                        margin: 0;
+                        span{
+                            font-size: 14px;
+                            font-weight: 300;
+                            padding-left: 8px;
+                        }
+                    }
+                    &_desc{
+                        color: #939393;
+                        font-size: 14px;
+                        font-weight: 300;
+                        margin: 0;
+                        margin-top: 10px;
+                    }
+                }
+                &_deadline{
+                    &_info{
+                        color: #444;
+                        font-size: 20px;
+                        font-weight: 700;
+                        margin: 0;
+                    }
+                    &_desc{
+                        color: #939393;
+                        font-size: 14px;
+                        font-weight: 300;
+                        margin: 0;
+                        margin-top: 10px;
+                    }
+                }
+                &_percentage{
+                    display: inline-flex;
+                    align-items: center;
+                    &_info{
+                        color: #939393;
+                        font-size: 16px;
+                        font-weight: 400;
+                        margin: 0;
+                    }
+                    &_desc{
+                        font-size: 30px;
+                        font-weight: 600;
+                        text-align: right;
+                        margin: 0;
+                        margin-top: 10px;
+                    }
+                }
+                &_timer{
+                    button{
+                        border-radius: 5px;
+                        background: #CCF5FB;
+                        border: none;
+                        padding: 8px 15px 10px 15px;
+                        font-size: 14px;
+                        color: #000C3E;
+                        font-weight: 500;
+                    }
+                }
+            }
+
+        }
+    }
+}

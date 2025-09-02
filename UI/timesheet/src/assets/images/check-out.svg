@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Timer" clip-path="url(#clip0_1497_2701)">
+<path id="Vector" d="M24 42C33.1127 42 40.5 34.6127 40.5 25.5C40.5 16.3873 33.1127 9 24 9C14.8873 9 7.5 16.3873 7.5 25.5C7.5 34.6127 14.8873 42 24 42Z" fill="#E18B6A" fill-opacity="0.14" stroke="#E18B6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M24 25.5L31.5 18" stroke="#E18B6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M19.5 3H28.5" stroke="#E18B6A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_1497_2701">
+<rect width="48" height="48" fill="white"/>
+</clipPath>
+</defs>
+</svg>

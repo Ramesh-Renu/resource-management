@@ -1,0 +1,54 @@
+.timesheet {
+  &__heading {
+    font-size: 20px;
+    line-height: 150%;
+    margin: 0 auto 20px;
+    padding: 0px 10px 4px;
+    color: var(--color-gray);
+  }
+  .chart-value-not-found {
+    color: var(--color-light-red);
+    padding: 50px 0;
+    text-align: center;
+    margin: auto;
+    font-weight: 500;
+    font-size: 25px;
+    width: fit-content;
+  }
+
+  :root {
+    --loader-background-color: #eeeeee;
+    --loader-highlight-color: #dedede;
+  }
+  .loading-card {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    text-align: center;
+    width: 100%;
+    height: 80vh;
+    .loading-card-skeleton {
+      width: 100%;
+      min-height: 150px;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        var(--loader-background-color) 25%,
+        var(--loader-highlight-color) 50%,
+        var(--loader-background-color) 75%
+      );
+      background-size: 200% 100%;
+      animation: loading 2s infinite ease-in-out;
+      border-radius: 8px;
+    }
+  }
+
+  @keyframes loading {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+}

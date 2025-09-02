@@ -1,0 +1,33 @@
+.team_overview{
+    &_container{
+        display: flex;
+        flex-direction: column;
+        > * {
+            display: inline-flex;
+            justify-content: space-between;
+            padding: 25px 0;
+            div{
+                width: 50%;
+                color: #000C3E;
+                font-weight: 400;
+                p{
+                    color: #000C3E;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 400;
+                    margin-top: 0;
+                    margin-bottom: 0.5rem;
+                }
+                h2{
+                    font-size: 36px;
+                    color: #000C3E;
+                    font-weight: 600;
+                }
+                label{
+                    color: #939393;
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,143 @@
+.projectlist {
+  &__heading {
+    font-size: 20px;
+    line-height: 150%;
+    margin: 0 auto 20px;
+    padding: 0px 10px 4px;
+    color: var(--color-primary-dark);
+    display: flex;
+    font-weight: 500;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    .react-dropdown-select {
+      border-radius: 6px;
+      border: 1px solid var(--color-light-light-gray);
+      background: var(--color-white);
+      height: 42px;
+      margin: 0 0 0;
+      padding: 13px 15px 13px 12px;
+      width: 150px;
+      .react-dropdown-select-content {
+        color: var(--color-darkLiver);
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        flex-wrap: nowrap;
+        span {
+          display: block;
+          width: 100%;
+          text-align: left;
+          white-space: nowrap;
+          float: none;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .react-dropdown-select-input {
+          display: inline;
+        }
+        .react-dropdown-select-option {
+          background: transparent;
+          color: var(--color-darkLiver);
+          font-size: 13px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          white-space: nowrap;
+          margin: 0;
+          &:first-child {
+            padding-left: 0px;
+          }
+        }
+      }
+      .react-dropdown-select-dropdown {
+        padding: 8px 0px 0px;
+        z-index: 100;
+        .react-dropdown-select-item {
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+          color: var(--color-gray);
+          margin: 0 0 5px 0;
+          padding-bottom: 12px;
+          text-align: center;
+          &.react-dropdown-select-item-selected {
+            color: var(--color-white);
+          }
+        }
+      }
+    }
+  }
+  .chart-value-not-found {
+    color: var(--color-light-red);
+    padding: 50px 0;
+    text-align: center;
+    margin: auto;
+    width: fit-content;
+    font-weight: 500;
+    font-size: 25px;
+  }
+  .container-body table.resource-management tr {
+    &.TeamchildList {
+      & td {
+        background-color: var(--color-light-white-2);
+      }
+    }
+    &.InnerChildDataCreate {
+      border: none;
+      background-color: var(--color-light-white-4);
+      td {
+        background-color: var(--color-light-white-4);
+      }
+    }
+    &.TeamchildList {
+      position: relative;
+      td {
+        padding-bottom: 8px;
+        padding-top: 8px;
+      }
+    }
+  }
+
+  :root {
+    --loader-background-color: #eeeeee;
+    --loader-highlight-color: #dedede;
+  }
+  .loading-card {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    text-align: center;
+    width: 100%;
+    height: 80vh;
+    .loading-card-skeleton {
+      width: 100%;
+      min-height: 150px;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        var(--loader-background-color) 25%,
+        var(--loader-highlight-color) 50%,
+        var(--loader-background-color) 75%
+      );
+      background-size: 200% 100%;
+      animation: loading 2s infinite ease-in-out;
+      border-radius: 8px;
+    }
+  }
+
+  @keyframes loading {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.flex-box {
+  display: flex;
+  flex-direction: row;
+  column-gap: 25px;
+  .flex-calendar {
+    input {
+      border-radius: 10px;
+      height: 45px;
+      padding: 8px 12px;
+      border: 1px solid #b5abab;
+      color: #4F4F4F;
+      width: 160px;
+    }
+  }
+}

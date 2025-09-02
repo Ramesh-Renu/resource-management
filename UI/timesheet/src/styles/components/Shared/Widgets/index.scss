@@ -1,0 +1,53 @@
+@import './TimeTracker.scss';
+@import './CurrentTask.scss';
+@import './LeaveDetails.scss';
+@import './TeamOverview.scss';
+@import './EmployeeStatus.scss';
+@import './InSufficientAttendance.scss';
+@import './DailyProgress.scss';
+
+.currentTask, .employeeStatus, .leaveDetails, .team_overview, .workReport, .insufficient_attendance, .dailyProgress{
+    width: 100%;
+    &_header{
+        display: flex;
+        justify-content: space-between;
+        p{
+            margin: 0;
+            font-size: 24px;
+            color: #000C3E;
+            font-weight: 600;
+        }
+        button{
+            border-radius: 5px;
+            background: #06A8BF;
+            border: none;
+            font-weight: 400;
+            font-size: 14px;
+        }
+        &_applyBtn{
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            button{
+                justify-content: center;
+                align-items: center;
+                padding: 8px 15px 10px 15px;
+                border: none;
+                border-radius: 5px;
+                background: #06A8BF;
+                color: #FFFFFF;
+            }
+            a{
+                color: #000C3E;
+                font-weight: 500;
+                letter-spacing: 0.42px;
+            }
+        }
+    }
+}
+.mtb-20{
+    margin: 20px 0;
+}

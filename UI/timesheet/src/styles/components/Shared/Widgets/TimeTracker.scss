@@ -1,0 +1,56 @@
+.timeTracker{
+    background: linear-gradient(180deg, rgba(0, 12, 62, 0.90) 0%, rgba(2, 8, 33, 0.90) 100%),url('../../../../assets/images/bg-banner.png') 100%;
+    color: #FFFFFF;
+    padding: 30px 40px;
+    .row{
+        align-items: center;
+    }
+    &_container{
+        &.other-user{
+            float: right;
+            white-space: nowrap;
+        }
+    
+        & p:first-child{
+            color: #CCD5F9;
+            font-size: 16px;
+            margin-bottom: 10px;
+            font-weight: 500;
+
+            @media (max-width: 1024px) {
+                font-size: 14px;
+            }
+        }
+        & p:last-child{
+            font-size: 30px;
+            font-weight: 700;
+            margin: 0;
+            @media (max-width: 1024px) {
+                font-size: 22px;
+            }
+        }
+    }
+    .userInfo{
+        *{
+        font-size: 16px;
+        margin: 0;
+        color: #CCD5F9;
+        @media (max-width: 1024px) {
+            font-size: 14px;
+        }
+        }
+        &-icon{
+            width: 100%;
+            border-radius: 50%;
+        }
+        &-name{
+            font-size: 30px;
+            font-style: normal;
+            font-weight: 700;
+            color: $color-white;
+            @media (max-width: 1024px) {
+                font-size: 22px;
+            }
+        }
+    }
+}

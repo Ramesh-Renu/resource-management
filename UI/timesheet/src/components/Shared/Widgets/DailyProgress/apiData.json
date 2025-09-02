@@ -1,0 +1,2075 @@
+{
+
+    "dailyProgress": [
+	{
+		"work_id": "9712a51c-c3ef-45b7-9eed-f214e9c3dce2",
+		"date": "2023-05-02",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Absolute path configuration setup",
+		"status": "Completed",
+		"comments": "Timesheet Application - India",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "cbcda5d2-634a-4b49-acbf-4bae89b873fa",
+		"date": "2023-05-02",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- React http api call reusable module creation",
+		"status": "Inprogress",
+		"comments": "Common Code Snippet for Future Use",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "30c9cf3d-d800-4a33-bb30-f984642de379",
+		"date": "2023-05-03",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Rest API call advanced configuration module basic setup",
+		"status": "Inprogress",
+		"comments": "Timesheet Application - India",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "02edea35-3ed6-4326-8a48-e7d05233dfe7",
+		"date": "2023-05-04",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- API integration issue",
+		"status": "Inprogress",
+		"comments": "Timesheet Application - India",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "206f9463-f10a-4145-83db-9e1e712c3e76",
+		"date": "2023-05-04",
+		"tool": "REPORTHUB",
+		"task": "SEO requirement based routing changes",
+		"status": "Inprogress",
+		"comments": "Trello Ticket Provided",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "bd9c90b3-e3aa-40ca-8640-489cbac2ef5f",
+		"date": "2023-05-05",
+		"tool": "REPORTHUB",
+		"task": "Company  & Collaboration module separate routing concept update",
+		"status": "Inprogress",
+		"comments": "Trello Ticket Provided",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "c53c6e42-03cd-4117-bbed-c2583b9cc063",
+		"date": "2023-05-08",
+		"tool": "REPORTHUB",
+		"task": "SEO requirement based routing changes - Overall",
+		"status": "Inprogress",
+		"comments": "Trello Ticket",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "4a4a9820-550e-4f62-97fa-509c97d1002a",
+		"date": "2023-05-09",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Dashboard sample design update",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "c1cc103c-d735-43f2-b1ac-1292f128f720",
+		"date": "2023-05-09",
+		"tool": "REPORTHUB",
+		"task": "SEO changes - Social login/registration routing issue",
+		"status": "Inprogress",
+		"comments": "Trello Ticket",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "e718a2e2-57bf-4ab4-a441-eac4fa5c9033",
+		"date": "2023-05-10",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Dashboard conflict fixes",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "0c1e5cc7-8ff0-4ba3-a2b8-cf502b265e1a",
+		"date": "2023-05-10",
+		"tool": "REPORTHUB",
+		"task": "1. Social login/registration routing issue\n2. Landing page routing path update",
+		"status": "Inprogress",
+		"comments": "Trello Ticket",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "3962558a-ece7-4e4a-987c-e5de736cd5b3",
+		"date": "2023-05-11",
+		"tool": "REPORTHUB",
+		"task": "Launch plan based SEO update & missing functionality reupdate.",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "4427ebc7-97d6-42d9-9c8d-809d073170c9",
+		"date": "2023-05-11",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- React responsive bootstrap updates",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "c16c4609-9fa0-40fd-b1aa-1919e8c3d2a2",
+		"date": "2023-05-12",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- React responsive bootstrap updates",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "66a71e15-f513-4fd3-a912-0e78a798810c",
+		"date": "2023-05-12",
+		"tool": "REPORTHUB",
+		"task": "1. Temporarily restricted - Greenroom features for Launch\n2. Pdf viewer customized toolbar alignment fix",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "2eb6dca3-1472-44cb-bf0e-7cb9a6d26a72",
+		"date": "2023-05-15",
+		"tool": "REPORTHUB",
+		"task": "PDF page mobile responsive issue fix",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "35e9b0f7-5601-477e-90d6-0e2dcb4d6a87",
+		"date": "2023-05-15",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Lazy loader & navigation feature component integration",
+		"status": "Inprogress",
+		"comments": "Internal timesheet required basic feature components creation",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "160de8a4-e976-4305-aeef-121cef95927a",
+		"date": "2023-05-16",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Customized common Loader for projects & duplicate rendering issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "61973c25-27e4-4d87-b95b-92ffd1851eb2",
+		"date": "2023-05-17",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Resource Management:- Customized common Loader for projects & duplicate rendering issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "ed9350c9-ade9-40f1-8f38-409bb24ec502",
+		"date": "2023-05-17",
+		"tool": "REPORTHUB",
+		"task": "Alpha launch deployment discussion, config updates & fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "dc27792e-6813-4108-ae81-cf13ca2cd9bb",
+		"date": "2023-05-17",
+		"tool": "REPORTHUB",
+		"task": "Alpha launch deployment discussion, config updates & fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "3225c168-ce1e-486d-8875-1344e39c3b4a",
+		"date": "2023-05-23",
+		"tool": "INTERNAL",
+		"task": "Software issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "8c133239-50f8-4acd-96e4-44b29c1b5b5d",
+		"date": "2023-05-23",
+		"tool": "REPORTHUB",
+		"task": "Consolidated issues on staging link",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "d21d93d1-7aa8-49bf-bc8a-6c713037334b",
+		"date": "2023-05-24",
+		"tool": "REPORTHUB",
+		"task": "Consolidated issues on staging link",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "dad8ff67-668f-4a39-8534-05f4785d4ceb",
+		"date": "2023-05-25",
+		"tool": "REPORTHUB",
+		"task": "Consolidated issues on staging link",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "3beae318-2f03-49cc-a44b-7fe646fd3c3e",
+		"date": "2023-05-25",
+		"tool": "REPORTHUB",
+		"task": "Authentication Cookies configuration and discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "b659dc81-95dd-43e5-b9ef-cf302c9c6032",
+		"date": "2023-05-26",
+		"tool": "INTERNAL",
+		"task": "Reporthub:- Language translation interface implementation",
+		"status": "Inprogress",
+		"comments": "Implementation for reporthub purpose - Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "69c22bf7-7d43-4fc1-b17c-3cea9b2cdee0",
+		"date": "2023-06-01",
+		"tool": "INTERNAL",
+		"task": "React redux concept - workout",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "231a277e-5542-4770-8a79-901cb6d4c3f4",
+		"date": "2023-06-01",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "New email Template Base Material Gathering & Development",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "10105780-5c6e-464b-8bfc-19d1b6492900",
+		"date": "2023-06-02",
+		"tool": "INTERNAL",
+		"task": "React redux concept & common loader",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "94a66ff8-bdcb-4fd6-b71c-6cea204a3676",
+		"date": "2023-06-05",
+		"tool": "OPIFEX",
+		"task": "Discussion & its new workflow catchups",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "ffcaaffc-04c5-449c-856b-ebce51bbd8f8",
+		"date": "2023-06-05",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Common dashboard design & its login concepts",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "c4e64369-620b-4715-8f17-a08270a1104c",
+		"date": "2023-06-06",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "Email Template Design",
+		"status": "Inprogress",
+		"comments": "In Progress",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "6b7a5100-29b4-45db-b603-938e9c08c578",
+		"date": "2023-06-06",
+		"tool": "PERMISSION",
+		"task": "Permission",
+		"status": "Inprogress",
+		"comments": "Permission",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "0cfcc843-c568-475a-b139-36cc0e1aac80",
+		"date": "2023-06-07",
+		"tool": "INTERNAL",
+		"task": "Authentication Problem",
+		"status": "Inprogress",
+		"comments": "Laptop user authentication problem",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "09159c62-dc81-448b-9ca8-37f5b8a14ca4",
+		"date": "2023-06-07",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "Rework on email template designs",
+		"status": "Inprogress",
+		"comments": "Got temporary lap and rework on designs missed",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "bf9a3dd3-202c-4745-98a0-6572438fd8eb",
+		"date": "2023-06-08",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "Email Template Design",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "668d08d5-c748-46a7-8cf2-0de6fc26d3aa",
+		"date": "2023-06-08",
+		"tool": "REPORTHUB",
+		"task": "Consolidated staging mentioned issue fixes",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "f63ca069-ebde-434f-ab09-a2264d249389",
+		"date": "2023-06-08",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Common dashboard design references",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "2f0a5c5c-f2fd-4241-ade4-d4069635faec",
+		"date": "2023-06-09",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "React redux concepts with dashboard widget implementation",
+		"status": "Inprogress",
+		"comments": "In Progress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "b449a366-0d96-4809-b5f9-bbf913ab1d96",
+		"date": "2023-06-12",
+		"tool": "OPIFEX",
+		"task": "React custom pagination on table",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "7e3ab3fc-b99f-4889-ad08-4ac74094a8c1",
+		"date": "2023-06-12",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Dashboard widget design implementation",
+		"status": "Inprogress",
+		"comments": "In Progress",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "e9839c9f-bdff-447d-b4ec-b60e922ddcfc",
+		"date": "2023-06-13",
+		"tool": "INTERNAL",
+		"task": "React autoscroll trigger & responsive popup concepts",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "462ce564-a05c-4263-ab81-120d85d137f2",
+		"date": "2023-06-13",
+		"tool": "OPIFEX",
+		"task": "Reset to initial data rendering analysis on custom hooks",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "e8233319-3dc7-40f2-9e68-bfeff800a80f",
+		"date": "2023-06-14",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "FAB email subscription template testing & modifications",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "ab25821f-78cb-4260-87d7-c14a6f2b10e8",
+		"date": "2023-06-14",
+		"tool": "OPIFEX",
+		"task": "Opifex standup call & search result not clearing issue",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "cdb2920f-c064-4dbf-95da-a856b4f8625a",
+		"date": "2023-06-15",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "React optimized template analysis",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "03f6e6e9-1e46-43ef-bd4b-a5f933147828",
+		"date": "2023-06-15",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "FAB email subscription template update & moved to live",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "4baa7da7-e6ce-40aa-b8ef-6abfddea0565",
+		"date": "2023-06-16",
+		"tool": "REPORTHUB",
+		"task": "Reporthub updates meeting",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "c031bc11-8410-4b94-95aa-28095fc8019f",
+		"date": "2023-06-16",
+		"tool": "INTERNAL",
+		"task": "React responsive template analysis",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "fea3c83a-c588-4ade-b524-3ae5c1aa4b04",
+		"date": "2023-06-16",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "Subscription Email Correction",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "433a964b-30f4-4559-8ce2-be03b4078b64",
+		"date": "2023-06-19",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "Subscription Email Correction",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "5aac17f1-14f4-4b12-8a32-1f18d68aaef2",
+		"date": "2023-06-19",
+		"tool": "INTERNAL",
+		"task": "React responsive template analysis",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "ad825cad-4e4a-45f3-b1bf-f16221b54a89",
+		"date": "2023-06-20",
+		"tool": "SUBSCRIPTION CENTER",
+		"task": "Email Correction Reported",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "cad85faf-3ebe-44d7-9a27-17d150cd9b3a",
+		"date": "2023-06-20",
+		"tool": "REPORTHUB",
+		"task": "Reporthub staging design issue fixes & technical knowledge updates",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "c47700aa-5dfd-4534-9cba-2c397913ba83",
+		"date": "2023-06-21",
+		"tool": "INTERNAL",
+		"task": "Common loader functionality implementation using redux concept",
+		"status": "Inprogress",
+		"comments": "Resource management",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "69e91523-a2bd-4e15-abbe-de1e38050ad2",
+		"date": "2023-06-22",
+		"tool": "INTERNAL",
+		"task": "Common loader functionality implementation using redux concept",
+		"status": "Inprogress",
+		"comments": "Resource management",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "6cd96d5f-8e5a-42f7-8c41-a98842d194e5",
+		"date": "2023-06-22",
+		"tool": "INTERNAL",
+		"task": "AI web creation concept and its workflow analysis",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "7e8aaec3-8806-4818-acb1-0ad5dc719cad",
+		"date": "2023-06-23",
+		"tool": "INTERNAL",
+		"task": "Ticker code walkthrought meet",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "9c4692b2-703f-4fb9-9b0f-9e3e413aa432",
+		"date": "2023-06-23",
+		"tool": "INTERNAL",
+		"task": "Node custom plugin compatibility and its creation using react",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "58086601-6cf0-4f93-b68a-6a586d2cbe8e",
+		"date": "2023-06-26",
+		"tool": "OPIFEX",
+		"task": "Opifex responsive design updates",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "828301f9-53ef-460c-818b-54ef1549a252",
+		"date": "2023-06-26",
+		"tool": "INTERNAL",
+		"task": "Ticker Tools simplification model R&D",
+		"status": "Inprogress",
+		"comments": "In Progress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "a442444b-cbde-4e31-b219-6b1e67faafa4",
+		"date": "2023-06-27",
+		"tool": "OPIFEX",
+		"task": "Opifex design fixes",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "f0a7b9a9-e8c3-4658-aa18-5349301d0a5a",
+		"date": "2023-06-27",
+		"tool": "INTERNAL",
+		"task": "Application Tools KT by leo",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "1ff6c479-6f8a-4b95-afa1-2ce1763b1ec6",
+		"date": "2023-06-27",
+		"tool": "INTERNAL",
+		"task": "Tools compatible design overview and its simplification R&D",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "dda8502f-18f8-421f-add6-e6f03f54f4a9",
+		"date": "2023-06-28",
+		"tool": "INTERNAL",
+		"task": "React web builder framework to build IR tools R&D",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "0146e30b-defa-425d-9267-1ca1970a360d",
+		"date": "2023-06-30",
+		"tool": "OPIFEX",
+		"task": "Opifex design fixes",
+		"status": "Inprogress",
+		"comments": "In Progress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "951f71d4-0e50-4173-b0b9-692f9ab8a9cc",
+		"date": "2023-06-30",
+		"tool": "INTERNAL",
+		"task": "React web builder framework to build IR tools R&D",
+		"status": "Inprogress",
+		"comments": "1 Hour Permission",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "db3a2867-2260-4bb2-80f5-5cffbe78870c",
+		"date": "2023-08-01",
+		"tool": "INTERNAL",
+		"task": "Meetings & Discussions",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "c44bc799-1ed2-41ff-a3b6-4a43b379f16b",
+		"date": "2023-08-01",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Code customization\nCard creation and detailed page routing",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "7580adcf-8bf3-439b-97b2-f66295ebb400",
+		"date": "2023-08-02",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban card creation & innerscroll update",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "9cf44cbd-d54d-446b-8ebf-bcb4064aa4c1",
+		"date": "2023-08-03",
+		"tool": "EMPLOYEE MANAGEMENT TOOL",
+		"task": "Widget chart integration - Employee Management Tool",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "ee99eb20-bae4-423c-ba48-0520f53dbd5f",
+		"date": "2023-08-04",
+		"tool": "INTERNAL",
+		"task": "Euroland IR website - ASP file code retrieve",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "54834fad-7356-4ed2-b325-9bf0b5ac5b3e",
+		"date": "2023-08-04",
+		"tool": "EMPLOYEE MANAGEMENT TOOL",
+		"task": "Design widget updates",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "d0fbafec-11e3-459d-a060-4efe9b4e8d91",
+		"date": "2023-08-07",
+		"tool": "EMPLOYEE MANAGEMENT TOOL",
+		"task": "Employee management tool - widget updates",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "49dbe836-f7b7-4992-81a4-f9d1d39ea75b",
+		"date": "2023-08-07",
+		"tool": "REPORTHUB",
+		"task": "Production mentioned issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "846d95f9-1e98-4656-8a8c-a9e09e92bc27",
+		"date": "2023-08-08",
+		"tool": "EMPLOYEE MANAGEMENT TOOL",
+		"task": "Employee management tool - widget & notification updates",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "d081c98c-fdf1-4345-93f9-41784362e7f2",
+		"date": "2023-08-09",
+		"tool": "INTERNAL",
+		"task": "Meetings & Discussions",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "32a88ef8-7e7e-4a2b-9bfe-fd949a591148",
+		"date": "2023-08-09",
+		"tool": "REPORTHUB",
+		"task": "ReportHub Production issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "b368e9ca-322c-4319-8a0b-8754eb45fc47",
+		"date": "2023-08-09",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Ticket creation page and form creation",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "79ab9fa5-eb10-41ad-9436-872f1527ebcc",
+		"date": "2023-08-10",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Ticket creation with multiple comments design implementation",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "7ee86d97-1825-4922-9cd9-8d162c2ff1e3",
+		"date": "2023-08-10",
+		"tool": "REPORTHUB",
+		"task": "ReportHub Production issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "20ed92be-965a-477e-be2d-2b93501013bd",
+		"date": "2023-08-11",
+		"tool": "REPORTHUB",
+		"task": "ReportHub Production issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "8f947d22-5170-47c3-ab6d-a750908671a7",
+		"date": "2023-08-11",
+		"tool": "EMPLOYEE MANAGEMENT TOOL",
+		"task": "API configuration base setup",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "9cb4ef79-f76e-4016-95cf-e4d7dcb90718",
+		"date": "2023-08-11",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support System - Updated Documentation - Design Flow walkthrough meet",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "f9142c20-42d2-44aa-95ee-368227f3c350",
+		"date": "2023-08-14",
+		"tool": "OPIFEX",
+		"task": "Opifex Sprint 5 review",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "5b4bfcb1-3510-431a-900e-e9d46e183109",
+		"date": "2023-08-14",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support System BRD Document go through",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "c1e01c65-875b-4edf-8356-c4d4249ecf2d",
+		"date": "2023-08-14",
+		"tool": "REPORTHUB",
+		"task": "ReportHub Production issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "a097fd5b-c53b-4dc3-b575-3ad90c510fd1",
+		"date": "2023-08-14",
+		"tool": "INTERNAL",
+		"task": "API configuration & Logger integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "1d111a5a-dcd0-4292-863f-da97ab519c22",
+		"date": "2023-08-16",
+		"tool": "REPORTHUB",
+		"task": "ReportHub Production issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "1b31d03a-3405-4348-9be2-12baf36b0438",
+		"date": "2023-08-16",
+		"tool": "INTERNAL",
+		"task": "Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "88d4996e-3788-40c7-8580-c9957635c550",
+		"date": "2023-08-16",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban board master available options",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "c62cdd45-3064-48da-948a-e2904d7ae2f4",
+		"date": "2023-08-17",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Master - Options to add Board/Labels and its position",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "64e70cb6-e8ef-47de-be1d-978a4ae8fcc5",
+		"date": "2023-08-18",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Master - Options to add Board/Labels and its position",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "9f7a63d3-eff3-4fb1-9d15-4fca999ececa",
+		"date": "2023-08-18",
+		"tool": "LEAVE",
+		"task": "Half Day Leave",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "fb160c3a-3034-4a6f-8278-e04423159576",
+		"date": "2023-08-21",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "cb972ad6-2ed8-47b0-9810-f3732fb03ae5",
+		"date": "2023-08-21",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Master - Options to add Board/Labels and its position",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "7216f724-7893-41f9-b752-4cdc6d6f89f4",
+		"date": "2023-08-22",
+		"tool": "SUPPORT SYSTEM",
+		"task": "SSO compatibility on implementation\nRedux Reducer methodology using login api call",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "dfd7147e-e5e8-430d-b084-8ae5390df8b3",
+		"date": "2023-08-23",
+		"tool": "INTERNAL",
+		"task": "Technical Discussion meeting",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "fcbe3a05-20d2-43ec-9007-2c4fc1cdec89",
+		"date": "2023-08-23",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Login screen - Redux Reducer methodology using sample api call",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "1c66e314-f32a-463b-9c8a-5ffaf803cb78",
+		"date": "2023-08-24",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "09542a62-39ae-42d4-a298-c9d53ca93bfd",
+		"date": "2023-08-24",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Layout rendering issue & Updates on page restriction when user logs in & Kanban board updates",
+		"status": "Inprogress",
+		"comments": "2 Hr Permission",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "e5a34e35-a7b2-46f8-a72d-7fce8b62d9f2",
+		"date": "2023-08-25",
+		"tool": "OPIFEX",
+		"task": "Sprint Planing metting",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "39bb2463-19fd-4cec-8998-7cf5db4b7eae",
+		"date": "2023-08-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "0d846ef4-0cf7-41ea-9333-f0217bff8987",
+		"date": "2023-08-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Master table user board mapping UI",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "776bc4ab-b40d-4a91-81c8-c794d2d69d52",
+		"date": "2023-08-28",
+		"tool": "INTERNAL",
+		"task": "Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "8bf5beab-47f4-4306-b1d8-2c4ec4a32970",
+		"date": "2023-08-28",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Master table user board mapping UI",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "c2ee6f9d-7908-4f4d-b41d-b5eef68197b7",
+		"date": "2023-08-29",
+		"tool": "INTERNAL",
+		"task": "Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "c2d5fda3-05e8-424d-9f4c-f27d43129b19",
+		"date": "2023-08-29",
+		"tool": "EMAIL TEMPLATE",
+		"task": "FAB Client Email Template Update",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "73a1cf2d-fee9-4839-bfc3-9093f7446d18",
+		"date": "2023-08-30",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint discussion meeting",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "8290314c-a99d-49ac-be5f-e0b42adc5553",
+		"date": "2023-08-30",
+		"tool": "EMAIL TEMPLATE",
+		"task": "FAB Client Email Template Update",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "7a033976-10a8-48be-a67c-b515256c2065",
+		"date": "2023-08-31",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support System design implementation",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "d78edb6b-3e63-40f5-8587-479799e9ee0d",
+		"date": "2023-07-03",
+		"tool": "INTERNAL",
+		"task": "Development activities & Application KT Meet",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "d8584b2e-a613-407f-a270-6a2b6f2a4891",
+		"date": "2023-07-03",
+		"tool": "INTERNAL",
+		"task": "Editor like UI for ticker feature creation using react",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "2706a1d8-54fc-4a82-a04a-14979ded1cc5",
+		"date": "2023-07-04",
+		"tool": "OPIFEX",
+		"task": "Opifex sprint 2 review",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "f0f4a941-df6b-4e06-9075-46a57b080524",
+		"date": "2023-07-04",
+		"tool": "INTERNAL",
+		"task": "Editor like UI for ticker feature creation using react",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "a8292e25-375a-426a-9538-ded1b1cb1b20",
+		"date": "2023-07-05",
+		"tool": "INTERNAL",
+		"task": "Editor like UI for ticker feature creation using react",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "572eb2f4-e7ad-4e11-bf6f-c10d1f950acf",
+		"date": "2023-07-05",
+		"tool": "IR TOOLS",
+		"task": "SFC Client - Chart Alignment mismatch issue",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "6b5aad26-8f15-4a44-97a8-e07e9d8a6395",
+		"date": "2023-07-06",
+		"tool": "INTERNAL",
+		"task": "Internal meeting & Application KT session",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "240e4216-91e2-4580-9571-802c942d2a31",
+		"date": "2023-07-06",
+		"tool": "INTERNAL",
+		"task": "R&D on customized react page editor concept",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "e6c3f217-3cf2-49c7-95d4-47b47bad2c3a",
+		"date": "2023-07-07",
+		"tool": "INTERNAL",
+		"task": "Configuration on customizable chart with page editor node",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "dc56045f-605a-4fb9-a356-f99f9bb7cfd2",
+		"date": "2023-07-10",
+		"tool": "OPIFEX",
+		"task": "Support tickets",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "260822f5-93bb-4988-938f-f7130ef93a54",
+		"date": "2023-07-10",
+		"tool": "INTERNAL",
+		"task": "Configuration on customizable chart with page editor node",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "3490ae6a-809e-4583-a15c-161140ad320a",
+		"date": "2023-07-11",
+		"tool": "INTERNAL",
+		"task": "Internal meeting & Application KT session",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "e67c55e8-4b26-4962-b396-71896b5991dc",
+		"date": "2023-07-11",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Customized template implementation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "b66c9f75-a1fe-405a-853c-c60bc1753995",
+		"date": "2023-07-11",
+		"tool": "INTERNAL",
+		"task": "Customizable chart using common component",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "7087930b-f700-4d3c-8984-00f5c8c10ce3",
+		"date": "2023-07-12",
+		"tool": "INTERNAL",
+		"task": "Internal meeting & Application KT session",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "940f5a34-14f5-4d20-9cf2-8eb00cff21cc",
+		"date": "2023-07-12",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Customized template implementation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "0b205591-797d-4117-8d59-4bbb904cf87f",
+		"date": "2023-07-13",
+		"tool": "INTERNAL",
+		"task": "Internal meeting & Application KT session",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "5c588b64-715d-417a-9f8a-d49cf7ccb0f9",
+		"date": "2023-07-13",
+		"tool": "RESOURCE MANAGEMENT",
+		"task": "Customized template implementation & Kanban R&D",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "835a3d63-3e6b-4949-bad5-a11207223a28",
+		"date": "2023-07-14",
+		"tool": "INTERNAL",
+		"task": "Internal meeting & Application KT session",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "ce1d9072-5f4b-423d-bba5-923de1c9d53a",
+		"date": "2023-07-14",
+		"tool": "INTERNAL",
+		"task": "Drag & Drop Customized Kanban Implementation",
+		"status": "Inprogress",
+		"comments": "Support System Project",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "d7313361-3bdc-4dcd-8752-101ae9dcc516",
+		"date": "2023-07-17",
+		"tool": "INTERNAL",
+		"task": "Drag & Drop Customized Kanban Implementation",
+		"status": "Inprogress",
+		"comments": "Support System Project",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "d9008035-b488-41d0-9600-6ee91bf8cc89",
+		"date": "2023-07-18",
+		"tool": "IR WEBSITE TEMPLATE",
+		"task": "Newsletter Subscription - website template feasibility test implementation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "be0fceb9-a3fe-4cb3-a82f-fca1d7d137ea",
+		"date": "2023-07-18",
+		"tool": "INTERNAL",
+		"task": "Email signature interface creation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "43aa94e1-0279-48d3-91c8-fd1ebcf0a7df",
+		"date": "2023-07-19",
+		"tool": "INTERNAL",
+		"task": "Email signature interface updates",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "942e20fe-871e-4535-8a29-b03c4ccff252",
+		"date": "2023-07-19",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Base Configuration",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "e3d1ead9-0575-4b37-b8fa-fb45eccd8d56",
+		"date": "2023-07-20",
+		"tool": "INTERNAL",
+		"task": "Internal Discussion & Meetings",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "5a056523-411a-4d7c-aaf8-6fc18d7f6436",
+		"date": "2023-07-20",
+		"tool": "INTERNAL",
+		"task": "Email signature support",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "2ba8f297-ef8e-4fc4-a74c-640a4727d4bc",
+		"date": "2023-07-20",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Base configuration & dashboard development",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "e3a690ca-80fc-4c30-acd2-d90f8e26fd0f",
+		"date": "2023-07-21",
+		"tool": "LEAVE",
+		"task": "Leave",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "6330c66f-d9c0-4d20-8a9b-71f44db70329",
+		"date": "2023-07-24",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban ticket creation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "2674f246-20b5-4114-8071-345788623d6d",
+		"date": "2023-07-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban multiple board draggable issue & Collapsible board integration",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "46171404-f9b1-4044-915c-4d51ccdd7089",
+		"date": "2023-07-26",
+		"tool": "INTERNAL",
+		"task": "Internal Meetings",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "494e0e05-c275-4615-8353-f4550c577815",
+		"date": "2023-07-26",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban board new design update with navigation menus",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "4f2c5c0f-ac22-488e-a2c3-786027f5cc4e",
+		"date": "2023-07-27",
+		"tool": "INTERNAL",
+		"task": "Employee management tool - Base configuration and layout preparation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "b26e9dcd-d28b-4a40-b5b9-4df3aa4c33b7",
+		"date": "2023-07-28",
+		"tool": "REPORTHUB",
+		"task": "Text content updates shared by leo",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "184cb3aa-7cc1-475f-900f-b5fe2ef4e00a",
+		"date": "2023-07-28",
+		"tool": "INTERNAL",
+		"task": "Employee management tool - Widget part design implementation",
+		"status": "Inprogress",
+		"comments": "Inprogress",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "1aeccb9a-bc6b-41a9-ac20-0a902bc5e978",
+		"date": "2023-07-31",
+		"tool": "INTERNAL",
+		"task": "Email signature updates",
+		"status": "Inprogress",
+		"comments": "Completed",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "a2bf9360-8768-4f0c-93c8-808da3dd54ac",
+		"date": "2023-07-31",
+		"tool": "INTERNAL",
+		"task": "Employee Management tool design widgets implementation",
+		"status": "Inprogress",
+		"comments": "2 Hrs Permission",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "b6e21320-7764-468e-8e39-ab8cc64014bd",
+		"date": "2023-09-01",
+		"tool": "REPORTHUB",
+		"task": "Improvements Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "fff0e47d-f0ab-4e94-a40f-f89b910cb3b7",
+		"date": "2023-09-01",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Login screen design implementation",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "9d1b3551-d5a6-4724-ba38-658ccb0c33e7",
+		"date": "2023-09-04",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Active Directory (AD) Login Integration for a Web Application",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "b97cfb13-9c4e-49e2-8cbd-bf399b7d35d8",
+		"date": "2023-09-05",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Meetings & Montly meeting discussions",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "5b3e26fa-df29-46ad-8b55-4b59da8bbc24",
+		"date": "2023-09-05",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Toast message using store concept & Base Store Api Integration",
+		"status": "Inprogress",
+		"comments": "1 Hr Permission",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "dbdaf2ff-e73d-4909-b3e8-7c9e4bff89b9",
+		"date": "2023-09-06",
+		"tool": "EMAIL TEMPLATE",
+		"task": "FAB - Email template design updates",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "2abdbe9b-200f-4891-9761-4d9fb5a05bbc",
+		"date": "2023-09-06",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban - API Integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "64b6f66c-8a90-4eb3-926d-5ee7da8a9b99",
+		"date": "2023-09-07",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban - API Redux State Handler Updates & CORS issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "49afd0cf-59ab-4688-83f8-8a4f6ef8b195",
+		"date": "2023-09-08",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Kanban - API Redux State Handler Updates & CORS issue meeting",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "218acb2c-3a66-4665-a51c-126cef02bcc8",
+		"date": "2023-09-11",
+		"tool": "LEAVE",
+		"task": "Leave",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "18da4950-0a67-4ec6-b51b-07bfa2238f79",
+		"date": "2023-09-12",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Board status API integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "c563393a-3bb5-45a3-83d5-ec21768e116f",
+		"date": "2023-09-12",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Board API integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "30ffa396-5668-4f00-81c0-57a1e275fcd0",
+		"date": "2023-09-13",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Board status API integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "48ea61ae-67a5-4794-8078-858115fc51ec",
+		"date": "2023-09-14",
+		"tool": "SUPPORT SYSTEM",
+		"task": "AD Login Integration & Docker publishing issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "21295cb0-27e2-43b8-a9cc-c97d5b7c9cb5",
+		"date": "2023-09-15",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Daily Standup & discussion on docker access issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "f7ffa869-39e6-43a1-9243-c7664259cd56",
+		"date": "2023-09-15",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Docker publishing issue & implementation R&D",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "52d3e3ba-71c2-4031-8a57-f998aabb52b8",
+		"date": "2023-09-19",
+		"tool": "EMAIL TEMPLATE",
+		"task": "FAB email template discussion & updates on live",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "463dc5ba-1030-43dc-b4e3-a96128b43c32",
+		"date": "2023-09-19",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support System meetings & sprint demo",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "3008b2aa-88c6-4fc5-aa3e-b5afe5057ae1",
+		"date": "2023-09-19",
+		"tool": "SUPPORT SYSTEM",
+		"task": "User role authentication",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "d40eb4ef-decc-44e6-82d4-8a05b0662276",
+		"date": "2023-09-20",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support system:\n- User authentication scenario issue\n- Code formatation\n- issue fixing",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "f6081d1f-601b-4687-a614-5d55754a55b3",
+		"date": "2023-09-20",
+		"tool": "INTERNAL",
+		"task": "Meetings & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "e72434cf-440d-47be-89ed-ccfccce057eb",
+		"date": "2023-09-21",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Design issues & User kanban status issues",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "e0e930ef-31d8-40a9-a716-aaf5f8a8c748",
+		"date": "2023-09-21",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Meetings & Sprint 1 Internal demo",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "4fb1c6cb-95ab-4fad-bc2e-2d002784ef57",
+		"date": "2023-09-22",
+		"tool": "LEAVE",
+		"task": "On Leave",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "ca2d7357-7c6a-4c80-8b7e-9b3d1d8cc588",
+		"date": "2023-09-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint 2 Discussion, Sub task segregation & estimations",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "acb6cae8-af77-4fc9-84b6-71d8b2fe4981",
+		"date": "2023-09-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "My teams UI Design",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "ce19fa20-653c-462c-adaf-410b8aa43f80",
+		"date": "2023-09-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "AD login consolidated issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "0646fc34-8b84-439c-ab94-63a46c7ffa25",
+		"date": "2023-09-26",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Meeting & Discussion about sprint 2 feature requirement",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "064344e8-6a15-4e88-bca6-10e2795c8cce",
+		"date": "2023-09-26",
+		"tool": "SUPPORT SYSTEM",
+		"task": "My teams UI Design with sortable feature",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "e874c007-e1ba-4f6d-83b1-69e76b96cc85",
+		"date": "2023-09-27",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Meetings & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "4b8892b4-ca49-4db4-820d-cbebf846efa0",
+		"date": "2023-09-27",
+		"tool": "REPORTHUB",
+		"task": "Meetings & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "34f398ed-8bb4-43e7-89e5-88013ca4a887",
+		"date": "2023-09-27",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Edit User profile - API Integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "63becb01-cce6-4b3b-8a6a-a379d2934043",
+		"date": "2023-09-28",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role Management(Settings->Roles) - UI Design",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "9cd6f9b3-82df-480b-b3ee-4cc09c07aa01",
+		"date": "2023-09-29",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role Management(Settings->Roles) - UI Design",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "36b15c15-474b-4245-b3db-76b829a033e6",
+		"date": "2023-09-29",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Meetings & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "90a38358-428c-4fa9-95d1-c0ebc6a922a2",
+		"date": "2023-09-29",
+		"tool": "SUPPORT SYSTEM",
+		"task": "US#12 - Consolidated Issues - Creation of a Kanban Board",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "79a8f8d7-bb5b-496b-96db-6869338bef77",
+		"date": "2023-10-03",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Daily standup meeting & discussions",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "cc701fb5-8026-40ab-a6a0-59ec21a4c85c",
+		"date": "2023-10-03",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role based restriction API integration",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "4500a9fd-0b1a-47fe-9b1b-89885bfdbd6a",
+		"date": "2023-10-04",
+		"tool": "INTERNAL",
+		"task": "TL - Monthly meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "4c5fcd3e-7d5a-4c21-9237-da2af847e251",
+		"date": "2023-10-04",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role based mapping issue & consolidated issue fixing",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "06d4f221-1473-47f4-8a6c-7f4dbbf68802",
+		"date": "2023-10-05",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Consolidated issue fixing",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "c6a5a835-61ef-42f8-86bd-8503dc59430d",
+		"date": "2023-10-05",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Settings Page Design update & Edit user profile issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "50a5d2e6-7d56-4774-bf40-9fa092ddc4bc",
+		"date": "2023-10-06",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support system Refinement meeting",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "85740ba5-01eb-4515-b34a-ed7b52eb4eb2",
+		"date": "2023-10-06",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Support system flow - Discussion meetings",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "cf1ef784-603b-4868-8bfe-45a3ddba70ce",
+		"date": "2023-10-06",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Consolidated issue fixing",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "a89b3f66-9568-4c0c-bd8f-d34a9824b6a8",
+		"date": "2023-10-06",
+		"tool": "INTERNAL",
+		"task": "Meetings & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "b3412ff6-a6b4-46ef-9263-e1ae1794021e",
+		"date": "2023-10-09",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint 2 review meeting",
+		"status": "Pending",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "9485f15d-a4cb-40a6-8731-28790b079a63",
+		"date": "2023-10-09",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Consolidated issue fixing",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "b610ce90-29a6-4ab7-923d-56aa594595f4",
+		"date": "2023-10-09",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint 3 Documentation walkthrough",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "e626da4b-f655-4336-88bb-49cc9b327f15",
+		"date": "2023-10-09",
+		"tool": "EMAIL TEMPLATE",
+		"task": "Fab - email template issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "ee999280-09de-4fc5-8316-1f8e65c186dc",
+		"date": "2023-10-10",
+		"tool": "EMAIL TEMPLATE",
+		"task": "FAB Client Email Changes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "62e2a439-d5c2-42cb-8c05-7cfe8c2e49ed",
+		"date": "2023-10-10",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint 3 Planning & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "93328f42-b341-4ef9-a6df-8079c670e831",
+		"date": "2023-10-10",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint 2 mentioned improvements & fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "2f666d4b-72e0-4d95-9182-75499ef2ffcd",
+		"date": "2023-10-11",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role based restriction scenario coverage - superadmin & admin",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 8
+	},
+	{
+		"work_id": "dd6821bd-61ef-44dd-a98f-7254f9cddff3",
+		"date": "2023-10-12",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Team Meeting & Discussions regarding sprint improvements",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "be4ae0e3-0b20-4f2b-b5fd-8c772f79014f",
+		"date": "2023-10-12",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role based restriction scenario coverage - superadmin & admin",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "e953d260-10c0-4b59-8eff-931021231fab",
+		"date": "2023-10-13",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Meetings & Discussion on ticketing flow",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "b51f628c-3729-48b2-9b46-1e38809ca867",
+		"date": "2023-10-13",
+		"tool": "SUPPORT SYSTEM",
+		"task": "All Roles Mapping Scenario covered - Given for testing",
+		"status": "Pending",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "f77ff63e-7d42-438a-8543-8deb6598a7e4",
+		"date": "2023-10-16",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role wise mapping consolidated issues",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "8b3ff779-f300-449a-9e0b-920a668ce6a0",
+		"date": "2023-10-16",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Elastic search seperate component R&D",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "0db83117-fcb0-4a84-b6b4-8b7c134ebaa5",
+		"date": "2023-10-17",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Team Meeting & Discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "27ef8636-1bd2-442e-b063-fcb29706cdf3",
+		"date": "2023-10-17",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Role Mapping restriction controlled from setting",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "d2deec06-99c9-464c-a7f7-a3932acd0177",
+		"date": "2023-10-17",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Elastic search seperate component R&D",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "1f0526e6-aa68-4c8e-a8e2-a6ddf25eca53",
+		"date": "2023-10-18",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Elastic search seperate component R&D",
+		"status": "Pending",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "dd6e29b3-ed7a-456d-8152-deb8e5796961",
+		"date": "2023-10-18",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Consolidated Issues",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "ae3d3e1e-e2b6-4a6c-8cb3-08efb69a5397",
+		"date": "2023-10-18",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Login screen design update",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "4c1d76aa-ebb5-49c7-ac63-6aa78ae3c9d8",
+		"date": "2023-10-19",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Login screen design update",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "3b6fd924-7d22-43a5-84a0-847229195d8f",
+		"date": "2023-10-19",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Consolidated Issues",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 3
+	},
+	{
+		"work_id": "406ed140-706b-4f7d-86e8-e78878c0a560",
+		"date": "2023-10-19",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Board Positioning & Mail request design updates",
+		"status": "Pending",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "7f8b2c3a-42d7-414c-a191-7136ede4ddef",
+		"date": "2023-10-25",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Discussions & Consolidated issue fixes",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 2
+	},
+	{
+		"work_id": "8690b1e2-8de4-40ba-8a65-173dbee72926",
+		"date": "2023-10-25",
+		"tool": "WISE",
+		"task": "WISE - Project base configuration setup",
+		"status": "Pending",
+		"comments": "",
+		"hours_spent": 6
+	},
+	{
+		"work_id": "d090de76-8357-4e7a-98b0-63908b2909e2",
+		"date": "2023-10-26",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint 4 Discussion & Planning",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "3d2ea641-b6f4-4e72-82a4-423332472615",
+		"date": "2023-10-26",
+		"tool": "WISE",
+		"task": "WISE discussion & Updates",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 1
+	},
+	{
+		"work_id": "6e3c58ee-76c5-4d7a-bede-7fb01d738971",
+		"date": "2023-10-26",
+		"tool": "WISE",
+		"task": "WISE - Common Layout setup",
+		"status": "Inprogress",
+		"comments": "2 Hour Permission",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "4171f25c-4bed-4de8-80f5-c98d0bf9d056",
+		"date": "2023-10-27",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Sprint discussion",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 0
+	},
+	{
+		"work_id": "95d34957-e8d2-484b-8c40-c162cb522b65",
+		"date": "2023-10-27",
+		"tool": "WISE",
+		"task": "Clock & Share ticker",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 7
+	},
+	{
+		"work_id": "97db20d2-9f1d-4f71-8985-7b646a89c704",
+		"date": "2023-10-30",
+		"tool": "WISE",
+		"task": "Clock & Share ticker issue",
+		"status": "Inprogress",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "e752b62e-bf86-491c-91bd-f43b83ec36d2",
+		"date": "2023-10-30",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Customer listing UI updates",
+		"status": "Completed",
+		"comments": "",
+		"hours_spent": 4
+	},
+	{
+		"work_id": "4bdbf525-e29d-4747-ad7e-9eb15744449b",
+		"date": "2023-10-31",
+		"tool": "SUPPORT SYSTEM",
+		"task": "Demo with Support Team member & Customer listing UI updates",
+		"status": "N/A",
+		"comments": "",
+		"hours_spent": 5
+	},
+	{
+		"work_id": "96bd45cd-5269-401b-9e82-e9ee7f71c46f",
+		"date": "2023-10-31",
+		"tool": "WISE",
+		"task": "Highchart common component updates",
+		"status": "N/A",
+		"comments": "",
+		"hours_spent": 3
+	}
+]
+}

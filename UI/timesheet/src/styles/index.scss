@@ -1,0 +1,22 @@
+@import "../../node_modules/@euroland/react/dist/esm/scss/variables.scss";
+@import "../../node_modules/@euroland/react/dist/esm/scss/index.scss";
+
+@import "./variables.scss";
+@import './fonts/font.scss';
+@import './icons/style.scss';
+@import '~bootstrap/scss/bootstrap.scss';
+
+@import "./components";
+@import "./pages";
+@import '../../node_modules/react-date-range/dist/styles.css'; // main style file
+@import '../../node_modules/react-date-range/dist/theme/default.css'; // theme css file
+
+body {
+  margin: 0;
+  font-family: $baseFont;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  background-color: #F7F8FA;
+}
+  

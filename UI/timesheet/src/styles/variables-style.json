@@ -1,0 +1,10 @@
+{
+    "common": {
+        "--default-font": "Outfit",
+        "--color-white": "#FFFFFF",
+        "--color-black": "#000000",
+        "--color-blue": "#2F80ED",
+        "--color-primary": "#00ADF0",
+        "--color-primary-dark": "#082b45"
+    }
+  }

@@ -1,0 +1,76 @@
+{
+  "translation": {
+    "login": {
+      "inprogress": "Logging in progress",
+      "with_eurolandID": "Login with Euroland ID",
+      "forgot_password": "Forgot Password?",
+      "success_msg": "You have successfully logged in to your account",
+      "inactive_user": "You are inactive state. Kindly contact administrator.",
+      "agency_login": "Agency Login",
+      "no_account": "Don't have an account",
+      "signup": "Signup",
+      "signup_access_orion": "Signup to access Orion",
+      "sign_up": "Sign Up",
+      "accept_terms_conditions": "By clicking you accept to terms and conditons",
+      "error": {
+        "firstname": "Please enter your first name.",
+        "lastname": "Please enter your last name.",
+        "email": "Please enter your email address.",
+        "invalidEmail": "Please enter a valid email address.",
+        "agency": "Please enter your agency.",
+        "country": "Please select your country.",
+        "phone": "Please enter a valid phone number.",
+        "agencyNotFound": "Agency not found"
+      },
+      "label": {
+        "firstname": "First name",
+        "lastname": "Last name",
+        "email": "Official Email",
+        "agency": "Agency",
+        "country": "Country",
+        "phone": "Phone"
+      },
+      "successfully_registered": "Successfully registered",
+      "waiting_for_response": "Waiting for admin to respond",
+      "for_queries_reach_us": "For other queries reach us at",
+      "mail_support_service": "support.service@euroland.com"
+    },
+    "layout": {
+      "header": {
+        "current": "current",
+        "user_settings": "User Settings",
+        "logout": "Logout",
+        "workspace_switch": "Workspace Switch"
+      }
+    },
+    "common": {
+      "welcome": "Welcome",
+      "loading": "Loading",
+      "calendar": "Calendar",
+      "create": "Create",
+      "edit": "Edit",
+      "edited": "Edited",
+      "update": "Update",
+      "hey": "Hey",
+      "keyword": "Keyword",
+      "members": "Members",
+      "due_date": "Due Date",
+      "labels": "Labels",
+      "archive": "Archive",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "select": "Select",
+      "enter_reason": "*Enter reason to continue",
+      "continue_btn": "Continue",
+      "new_filed": "New Field",
+      "submit": "Submit",
+      "save": "Save",
+      "search": "Search",
+      "no_records": "No records",
+      "home": "Home",
+      "enter": "Enter",
+      "add": "Add",
+      "save_changes": "Save Changes"
+    }
+  }
+}

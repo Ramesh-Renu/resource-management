@@ -1,0 +1,217 @@
+@import "variables";
+
+@font-face {
+  font-family: '#{$icomoon-font-family}';
+  src:  url('#{$icomoon-font-path}/#{$icomoon-font-family}.eot?rlogw1');
+  src:  url('#{$icomoon-font-path}/#{$icomoon-font-family}.eot?rlogw1#iefix') format('embedded-opentype'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.ttf?rlogw1') format('truetype'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.woff?rlogw1') format('woff'),
+    url('#{$icomoon-font-path}/#{$icomoon-font-family}.svg?rlogw1##{$icomoon-font-family}') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: '#{$icomoon-font-family}' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-up-arrow {
+  &:before {
+    content: $icon-up-arrow; 
+  }
+}
+.icon-down-arrow {
+  &:before {
+    content: $icon-down-arrow; 
+  }
+}
+.icon-file-code {
+  &:before {
+    content: $icon-file-code;     
+    color: #06a8bf;
+  }
+}
+.icon-ms-excel {
+  &:before {
+    content: $icon-ms-excel;     
+    color: #3a9854;
+  }
+}
+.icon-trash {
+  &:before {
+    content: $icon-trash;     
+    color: #f00;
+  }
+}
+.icon-pencil {
+  &:before {
+    content: $icon-pencil;     
+    color: #06a8bf;
+  }
+}
+.icon-right-arrow {
+  &:before {
+    content: $icon-right-arrow;     
+    color: #939393;
+  }
+}
+.icon-left-arrow {
+  &:before {
+    content: $icon-left-arrow;     
+    color: #939393;
+  }
+}
+.icon-cancel .path1 {
+  &:before {
+    content: $icon-cancel-path1;  
+    color: rgb(246, 248, 252);
+  }
+}
+.icon-cancel .path2 {
+  &:before {
+    content: $icon-cancel-path2;  
+    margin-left: -1em;  
+    color: rgb(68, 68, 68);
+  }
+}
+.icon-approve .path1 {
+  &:before {
+    content: $icon-approve-path1;  
+    color: rgb(6, 168, 191);
+  }
+}
+.icon-approve .path2 {
+  &:before {
+    content: $icon-approve-path2;  
+    margin-left: -1em;  
+    color: rgb(255, 255, 255);
+  }
+}
+.icon-rejected {
+  &:before {
+    content: $icon-rejected;     
+    color: #ce3131;
+  }
+}
+.icon-approved {
+  &:before {
+    content: $icon-approved;     
+    color: #3a9854;
+  }
+}
+.icon-calendar {
+  &:before {
+    content: $icon-calendar;     
+    color: #000c3e;
+  }
+}
+.icon-check {
+  &:before {
+    content: $icon-check;     
+    color: #000c3e;
+  }
+}
+.icon-folder {
+  &:before {
+    content: $icon-folder;     
+    color: #939393;
+  }
+}
+.icon-logo .path1 {
+  &:before {
+    content: $icon-logo-path1;  
+    color: rgb(8, 43, 69);
+  }
+}
+.icon-logo .path2 {
+  &:before {
+    content: $icon-logo-path2;  
+    margin-left: -11.0830078125em;  
+    color: rgb(8, 43, 69);
+  }
+}
+.icon-logo .path3 {
+  &:before {
+    content: $icon-logo-path3;  
+    margin-left: -11.0830078125em;  
+    color: rgb(0, 173, 240);
+  }
+}
+.icon-logo .path4 {
+  &:before {
+    content: $icon-logo-path4;  
+    margin-left: -11.0830078125em;  
+    color: rgb(0, 173, 240);
+  }
+}
+.icon-logout {
+  &:before {
+    content: $icon-logout;     
+    color: #939393;
+  }
+}
+.icon-more {
+  &:before {
+    content: $icon-more; 
+  }
+}
+.icon-mouse {
+  &:before {
+    content: $icon-mouse;     
+    color: #939393;
+  }
+}
+.icon-pause {
+  &:before {
+    content: $icon-pause;     
+    color: #f00;
+  }
+}
+.icon-sort-by {
+  &:before {
+    content: $icon-sort-by;     
+    color: #000c3e;
+  }
+}
+.icon-stop {
+  &:before {
+    content: $icon-stop;     
+    color: #f00;
+  }
+}
+.icon-users {
+  &:before {
+    content: $icon-users;     
+    color: #939393;
+  }
+}
+.icon-close {
+  &:before {
+    content: $icon-close; 
+  }
+}
+.icon-home {
+  &:before {
+    content: $icon-home;     
+    color: #939393;
+  }
+}
+.icon-timesheet {
+  &:before {
+    content: $icon-timesheet;     
+    color: #939393;
+  }
+}
+
